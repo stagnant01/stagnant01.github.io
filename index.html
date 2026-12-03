@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Malapo | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; color: #263247; background: #fff; line-height: 1.7; }
+    header { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #e5eaf1; }
+    .nav { width: min(1000px, 90%); margin: auto; min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-size: 1.3rem; font-weight: bold; color: #315f9f; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; }
+    nav a { color: #526176; text-decoration: none; font-size: .95rem; font-weight: bold; }
+    nav a:hover { color: #315f9f; }
+    section { scroll-margin-top: 85px; min-height: 75vh; padding: 90px 0; display: flex; align-items: center; }
+    .container { width: min(1000px, 90%); margin: auto; }
+    .hero { background: #f4f7fb; }
+    .hero-content { display: grid; grid-template-columns: 1.4fr .8fr; align-items: center; gap: 55px; }
+    .small-title { color: #315f9f; font-size: .8rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.3rem); line-height: 1.12; margin: 12px 0; }
+    h1 span, h2 span { color: #315f9f; }
+    h2 { font-size: 2.2rem; margin-bottom: 18px; }
+    p { color: #68758a; }
+    .hero p.description { max-width: 570px; font-size: 1.05rem; }
+    .photo { width: 260px; height: 320px; justify-self: center; border-radius: 14px; overflow: hidden; border: 7px solid white; box-shadow: 0 12px 35px #233b5c20; background: #e9eef5; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .button { display: inline-block; margin-top: 22px; padding: 10px 20px; border-radius: 6px; background: #315f9f; color: white; text-decoration: none; font-weight: bold; }
+    .button:hover { background: #234777; }
+    .content { max-width: 760px; }
+    .soft { background: #f7f9fc; }
+    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-top: 25px; }
+    .item { border: 1px solid #e1e7ef; border-radius: 9px; padding: 20px; background: white; }
+    .item h3 { margin-bottom: 7px; color: #315f9f; }
+    .item p { font-size: .93rem; }
+    .contact-link { color: #5b9cff; font-weight: bold; }
+    footer { text-align: center; padding: 24px; color: #778397; border-top: 1px solid #e5eaf1; font-size: .9rem; }
+    @media (max-width: 700px) {
+      .nav { padding: 12px 0; flex-direction: column; }
+      nav { justify-content: center; gap: 13px; }
+      nav a { font-size: .85rem; }
+      section { padding: 70px 0; min-height: auto; }
+      .hero-content { grid-template-columns: 1fr; text-align: center; gap: 30px; }
+      .photo { grid-row: 1; width: 210px; height: 260px; }
+      .hero p.description { margin: auto; }
+    }
+
+body {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+header {
+    background-color: #181818;
+    border-bottom: 1px solid #333;
+}
+
+nav a {
+    color: #cccccc;
+}
+
+nav a:hover {
+    color: #5b9cff;
+}
+
+.hero {
+    background-color: #121212;
+}
+
+.soft {
+    background-color: #181818;
+}
+
+p {
+    color: #b0b0b0;
+}
+
+.item {
+    background-color: #202020;
+    border: 1px solid #333;
+}
+
+.item h3 {
+    color: #5b9cff;
+}
+
+h1, h2, h3 {
+    color: #f5f5f5;
+}
+
+h1 span, h2 span {
+    color: #5b9cff;
+}
+
+footer {
+    background-color: #181818;
+    color: #999;
+    border-top: 1px solid #333;
+}
+
+.contact-link {
+    color: #5b9cff;
+}
+
+.photo {
+    border-color: #252525;
+}
+
+
+/* Pixel Bat Animation */
+
+.bat-float {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+        animation: bat-fly 3s ease-in-out infinite;
+}
+
+.pixel-bat {
+    width: 100px;
+    height: 55px;
+    overflow: visible;
+}
+
+.bat-left-wing,
+.bat-right-wing {
+    transform-box: fill-box;
+    animation: bat-flap 0.35s steps(2, end) infinite alternate;
+}
+
+.bat-left-wing {
+    transform-origin: right center;
+}
+
+.bat-right-wing {
+    transform-origin: left center;
+}
+
+@keyframes bat-flap {
+    from {
+        transform: scaleY(0.5);
+    }
+    to {
+        transform: scaleY(1.2);
+    }
+}
+@keyframes bat-fly {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="logo" href="#home">JM.</a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <div class="small-title">Computer Science Student</div>
+          <h1>Hello, I'm <span>John Malapo.</span></h1>
+          <h3>Aspiring Game Developer</h3>
+          <p class="description">I'm a Computer Science student who enjoys learning about technology, programming, and creating things through code. My goal is to become a game developer and bring my ideas to life.</p>
+          <a class="button" href="#about">Learn More</a>
+
+<div class="bat-float">
+    <svg class="pixel-bat" viewBox="0 0 100 55"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Left wing -->
+        <g class="bat-left-wing" fill="#5b9cff">
+            <path d="M50 27 L42 12 L36 18 L29 8
+                     L27 21 L15 13 L20 29
+                     L8 26 L17 39 L30 43
+                     L40 36 Z"/>
+        </g>
+
+        <!-- Right wing -->
+        <g class="bat-right-wing" fill="#5b9cff">
+            <path d="M50 27 L58 12 L64 18 L71 8
+                     L73 21 L85 13 L80 29
+                     L92 26 L83 39 L70 43
+                     L60 36 Z"/>
+        </g>
+
+        <!-- Body -->
+        <g fill="#5b9cff">
+            <rect x="44" y="19" width="12" height="20"/>
+            <rect x="43" y="15" width="5" height="7"/>
+            <rect x="52" y="15" width="5" height="7"/>
+            <rect x="40" y="37" width="6" height="5"/>
+            <rect x="54" y="37" width="6" height="5"/>
+        </g>
+
+        <!-- Eyes -->
+        <g fill="#ffffff">
+            <rect x="46" y="25" width="2" height="3"/>
+            <rect x="52" y="25" width="2" height="3"/>
+        </g>
+    </svg>
+</div>
+
+        </div>
+        <div class="photo"><img src="john.jpg" alt="My Profile Picture">
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container content">
+        <div class="small-title">Get to know me</div>
+        <h2>About <span>Me</span></h2>
+        <p>Hi! I'm John, a Computer Science student from the Philippines. I'm currently learning programming and improving my skills through school activities and personal projects.</p>
+        <p style="margin-top:14px;">Outside programming, I enjoy online games, watching anime, reading manhwa, and cosplay. I believe every small step and every challenge can help me become a better developer.</p>
+      </div>
+    </section>
+
+    <section class="soft" id="skills">
+      <div class="container">
+        <div class="small-title">What I'm learning</div>
+        <h2>My <span>Skills</span></h2>
+        <p>These are some of the languages and skills I have been studying.</p>
+        <div class="skills">
+          <div class="item"><h3>HTML</h3><p>Building the structure of web pages.</p></div>
+          <div class="item"><h3>CSS</h3><p>Styling websites and layouts.</p></div>
+          <div class="item"><h3>Java</h3><p>Learning programming and object-oriented concepts.</p></div>
+          <div class="item"><h3>C</h3><p>Practicing programming fundamentals.</p></div>
+          <div class="item"><h3>Python</h3><p>Learning basic programming concepts.</p></div>
+          <div class="item"><h3>Problem Solving</h3><p>Practicing logic, debugging, and finding solutions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="small-title">What I've worked on</div>
+        <h2>My <span>Projects</span></h2>
+        <div class="projects">
+          <div class="item"><h3>JPP Motel Reservation</h3><p>A Java console application for creating, viewing, managing, and cancelling motel room reservations.</p></div>
+          <div class="item"><h3>Personal Portfolio</h3><p>A simple website made with HTML and CSS to introduce myself and share my learning journey.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="contact">
+      <div class="container content">
+        <div class="small-title">Say hello</div>
+        <h2>Contact <span>Me</span></h2>
+        <p>Want to connect, share ideas, or talk about programming and games? Feel free to reach out.</p>
+        <p style="margin-top:18px;">Email: <a class="contact-link" href="mailto:aisatmalapo@gmail.com">aisatmalapo@gmail.com</a></p>
+        <p>GitHub: <a class="contact-link"
+   href="https://github.com/stagnant01"
+   target="_blank">
+   Visit my GitHub
+</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 John Malapo · Made with HTML and CSS</footer>
+</body>
+</html>
